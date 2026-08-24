@@ -1,0 +1,34 @@
+{
+  "train": [
+    {"words": ["the", "cat", "sleeps"], "tags": ["DET", "NOUN", "VERB"]},
+    {"words": ["a", "dog", "runs"], "tags": ["DET", "NOUN", "VERB"]},
+    {"words": ["the", "dog", "eats", "food"], "tags": ["DET", "NOUN", "VERB", "NOUN"]},
+    {"words": ["birds", "fly"], "tags": ["NOUN", "VERB"]},
+    {"words": ["children", "play", "outside"], "tags": ["NOUN", "VERB", "ADV"]},
+    {"words": ["the", "small", "bird", "sings"], "tags": ["DET", "ADJ", "NOUN", "VERB"]},
+    {"words": ["a", "big", "dog", "chases", "the", "cat"], "tags": ["DET", "ADJ", "NOUN", "VERB", "DET", "NOUN"]},
+    {"words": ["she", "reads", "a", "book"], "tags": ["PRON", "VERB", "DET", "NOUN"]},
+    {"words": ["he", "writes", "letters"], "tags": ["PRON", "VERB", "NOUN"]},
+    {"words": ["they", "walk", "to", "school"], "tags": ["PRON", "VERB", "ADP", "NOUN"]},
+    {"words": ["we", "like", "the", "new", "park"], "tags": ["PRON", "VERB", "DET", "ADJ", "NOUN"]},
+    {"words": ["the", "student", "is", "happy"], "tags": ["DET", "NOUN", "AUX", "ADJ"]},
+    {"words": ["the", "teacher", "helps", "students"], "tags": ["DET", "NOUN", "VERB", "NOUN"]},
+    {"words": ["my", "friend", "cooks", "dinner"], "tags": ["PRON", "NOUN", "VERB", "NOUN"]},
+    {"words": ["cars", "move", "quickly"], "tags": ["NOUN", "VERB", "ADV"]},
+    {"words": ["the", "red", "car", "stops"], "tags": ["DET", "ADJ", "NOUN", "VERB"]},
+    {"words": ["an", "old", "man", "walks", "slowly"], "tags": ["DET", "ADJ", "NOUN", "VERB", "ADV"]},
+    {"words": ["we", "see", "a", "blue", "house"], "tags": ["PRON", "VERB", "DET", "ADJ", "NOUN"]},
+    {"words": ["the", "happy", "child", "plays"], "tags": ["DET", "ADJ", "NOUN", "VERB"]},
+    {"words": ["dogs", "and", "cats", "run"], "tags": ["NOUN", "CCONJ", "NOUN", "VERB"]}
+  ],
+  "test": [
+    {"words": ["the", "dog", "runs"], "tags": ["DET", "NOUN", "VERB"]},
+    {"words": ["a", "small", "cat", "sleeps"], "tags": ["DET", "ADJ", "NOUN", "VERB"]},
+    {"words": ["she", "reads", "the", "book"], "tags": ["PRON", "VERB", "DET", "NOUN"]},
+    {"words": ["they", "walk", "outside"], "tags": ["PRON", "VERB", "ADV"]},
+    {"words": ["the", "teacher", "is", "happy"], "tags": ["DET", "NOUN", "AUX", "ADJ"]},
+    {"words": ["we", "see", "a", "red", "car"], "tags": ["PRON", "VERB", "DET", "ADJ", "NOUN"]},
+    {"words": ["birds", "fly", "quickly"], "tags": ["NOUN", "VERB", "ADV"]},
+    {"words": ["my", "friend", "likes", "food"], "tags": ["PRON", "NOUN", "VERB", "NOUN"]}
+  ]
+}
